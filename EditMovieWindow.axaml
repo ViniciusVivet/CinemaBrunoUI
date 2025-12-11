@@ -1,0 +1,29 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        x:Class="CinemaBrunoUI.EditMovieWindow"
+        Width="420" Height="260"
+        Title="Filme"
+        WindowStartupLocation="CenterOwner">
+
+  <StackPanel Margin="15">
+    <TextBlock Text="Título:"/>
+    <TextBox x:Name="TituloTextBox" Margin="0,2,0,8"/>
+
+    <TextBlock Text="Ano:"/>
+    <TextBox x:Name="AnoTextBox" Margin="0,2,0,8"/>
+
+    <TextBlock Text="Gênero:"/>
+    <TextBox x:Name="GeneroTextBox" Margin="0,2,0,14"/>
+
+    <StackPanel Orientation="Horizontal"
+                HorizontalAlignment="Right">
+      <Button Content="Cancelar"
+              Margin="0,0,5,0"
+              MinWidth="80"
+              Click="Cancelar_Click"/>
+      <Button Content="Salvar"
+              MinWidth="80"
+              Click="Salvar_Click"/>
+    </StackPanel>
+  </StackPanel>
+</Window>

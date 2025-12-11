@@ -1,0 +1,53 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:models="clr-namespace:CinemaBrunoUI.Models"
+        mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+        x:Class="CinemaBrunoUI.MainWindow"
+        x:CompileBindings="False"
+        Title="Cinema do Bruno"
+        Background="#0b0f1a">
+
+  <DockPanel Margin="12">
+    <TextBlock Text="Cinema do Bruno"
+               FontSize="20"
+               FontWeight="SemiBold"
+               Foreground="#7cf5ff"
+               DockPanel.Dock="Top"
+               Margin="0,0,0,12"/>
+
+    <DockPanel DockPanel.Dock="Bottom" Margin="0,12,0,0">
+      <StackPanel Orientation="Horizontal"
+                  HorizontalAlignment="Left"
+                  Spacing="6">
+        <Button Content="Adicionar" Click="Adicionar_Click" MinWidth="90" Background="#11182a" Foreground="#c8e1ff"/>
+        <Button Content="Editar" Click="Editar_Click" MinWidth="90" Background="#11182a" Foreground="#c8e1ff"/>
+        <Button Content="Remover" Click="Remover_Click" MinWidth="90" Background="#4b1a1a" Foreground="#ffd6d6"/>
+      </StackPanel>
+      <TextBlock Text="{Binding TotalFilmes}"
+                 HorizontalAlignment="Right"
+                 VerticalAlignment="Center"
+                 Foreground="#7cf5ff"
+                 FontWeight="SemiBold"
+                 Margin="0,0,4,0"/>
+    </DockPanel>
+
+    <DataGrid ItemsSource="{Binding Filmes}"
+              x:Name="FilmesGrid"
+              AutoGenerateColumns="False"
+              SelectionMode="Single"
+              Background="#0f1625"
+              Foreground="#e0ecff"
+              GridLinesVisibility="None"
+              HeadersVisibility="Column"
+              BorderBrush="#202a40"
+              BorderThickness="1">
+      <DataGrid.Columns>
+        <DataGridTextColumn Header="Título" Binding="{Binding Titulo}" Width="2*"/>
+        <DataGridTextColumn Header="Ano" Binding="{Binding Ano}" Width="1*"/>
+        <DataGridTextColumn Header="Gênero" Binding="{Binding Genero}" Width="1.5*"/>
+      </DataGrid.Columns>
+    </DataGrid>
+  </DockPanel>
+</Window>
