@@ -1,18 +1,22 @@
 🎬 CinemaBrunoUI — Aplicação Pedagógica em C# + Avalonia
 
-Projeto usado em aula para ensinar desenvolvimento moderno em C#/.NET, evoluindo do terminal para uma interface gráfica real usando Avalonia UI.
+Aplicação criada para ensinar desenvolvimento moderno em C#/.NET, mostrando a evolução natural do terminal para uma interface gráfica real usando Avalonia UI.
 
-Este aplicativo gerencia uma lista de filmes com CRUD completo, binding, validação, persistência em JSON e interface escura estilizada — exatamente como se ensina na indústria, mas adaptado para fins educacionais.
+O projeto apresenta um CRUD de filmes com binding, validação, persistência em JSON e uma interface escura estilizada.
+Tudo foi estruturado de forma clara para facilitar o estudo e replicar práticas comuns de projetos reais — mas com foco educacional.
 
-Serve para alunos seguirem o passo a passo.
+Este repositório serve como apoio para aulas, prática guiada e experimentação dos alunos.
 
 📸 Prints da Aplicação
 
-Crie depois a pasta docs/ com as imagens:
 
-docs/print-lista.png — Tela principal com o DataGrid
+Tela principal com o DataGrid -
+![Tela principal](docs/print-lista.png)
 
-docs/print-editar.png — Janela de edição/adição de filmes
+
+Janela de edição/adição de filmes
+![Janela de edição](docs/print-editar.png)
+
 
 (Dica: Prints deixam o repositório muito mais convidativo e profissional.)
 
